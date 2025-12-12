@@ -1,0 +1,4 @@
+// Insert a document into to the database
+use my_db
+db.createCollection('school')
+db.school.insert({"name": "ALX"})
